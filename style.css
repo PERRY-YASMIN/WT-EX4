@@ -1,0 +1,963 @@
+/* ==========================================================================
+   EXPERIMENT 4: ADVANCED CSS3 FEATURES
+   Theme: Tech News Aggregator (Consistent with Exp 1, Exp 2 & Exp 3)
+   
+   CSS3 Concepts Applied:
+   1. Rounded Corners (border-radius)
+   2. Border Images (border-image)
+   3. Multiple Backgrounds (background-image)
+   4. Pseudo-classes (:hover, :focus, :required, :valid, :invalid)
+   5. Adjacent Sibling Combinator (A + B)
+   6. nth-child() Odd / Even Striping
+   ========================================================================== */
+
+/* ==========================================================================
+   REQUIRED CSS CONCEPTS FOR LAB VERIFICATION (EXPERIMENT 4)
+   ========================================================================== */
+
+/* 1. ROUNDED CORNERS — border-radius */
+.card-section,
+.hero-box,
+.featured-border-story,
+.form-box {
+    border-radius: 8px;
+}
+
+.category-card,
+.article-card,
+.concept-demo-card,
+.sibling-box,
+img {
+    border-radius: 6px;
+}
+
+.nav-links a,
+.tag,
+.lab-badge,
+.btn,
+.hero-tag,
+input,
+select,
+button,
+.demo-box,
+.demo-stripes-list,
+.lab-instruction-box {
+    border-radius: 4px;
+}
+
+/* 2. BORDER IMAGE — border-image */
+.featured-border-story {
+    border: 8px solid transparent;
+    border-image: linear-gradient(135deg, #123B5D 0%, #246B91 35%, #4C9FAD 70%, #F4C95D 100%) 20 stretch;
+}
+
+.demo-border-image-box {
+    border: 5px solid transparent;
+    border-image: linear-gradient(90deg, #123B5D, #4C9FAD, #F4C95D) 15 stretch;
+}
+
+/* 3. MULTIPLE BACKGROUNDS — background-image */
+.hero-box {
+    background-image: 
+        linear-gradient(rgba(18, 59, 93, 0.88), rgba(36, 107, 145, 0.88)),
+        url("https://th.bing.com/th/id/OIP.6Fxz4Ahxz2hz7jIo6PAdfQHaE8?w=247&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.demo-multi-bg-box {
+    background-image: 
+        linear-gradient(135deg, rgba(18, 93, 58, 0.8), rgba(120, 173, 76, 0.8)),
+        url("https://th.bing.com/th/id/OIP.Q6EyDeoKmjJMRpEe1l9b1QHaE8?w=251&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* 4. HOVER — :hover */
+.nav-links a:hover {
+    background-color: #246B91;
+    text-decoration: none;
+}
+
+.article-card:hover {
+    box-shadow: 0 4px 12px rgba(18, 59, 93, 0.15);
+    border-color: #246B91;
+    transform: translateY(-3px);
+    transition: all 0.25s ease;
+}
+
+.category-card:hover {
+    background-color: #E8F4F8;
+    border-color: #4C9FAD;
+    transform: translateY(-2px);
+    transition: all 0.25s ease;
+}
+
+.concept-demo-card:hover {
+    border-color: #246B91;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.btn:hover,
+button.btn-submit:hover {
+    background-color: #123B5D;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* 5. FOCUS — :focus */
+input:focus,
+select:focus,
+.demo-focus-input:focus {
+    outline: none;
+    border-color: #246B91;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(36, 107, 145, 0.25);
+    transition: all 0.2s ease;
+}
+
+/* 6. REQUIRED — :required */
+input:required,
+select:required,
+.demo-required-input:required {
+    border-left: 4px solid #F4C95D;
+    background-color: #FCFDFD;
+}
+
+/* 7. VALID — :valid */
+input[type="email"]:valid:not(:placeholder-shown),
+.demo-valid-input:valid:not(:placeholder-shown) {
+    border-color: #2E7D32;
+    background-color: #F1F8E9;
+    box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.20);
+}
+
+/* 8. INVALID — :invalid */
+input[type="email"]:invalid:not(:placeholder-shown),
+.demo-invalid-input:invalid:not(:placeholder-shown) {
+    border-color: #C62828;
+    background-color: #FFEBEE;
+    box-shadow: 0 0 0 2px rgba(198, 40, 40, 0.20);
+}
+
+/* 9. ADJACENT SIBLING — A + B */
+.sibling-box h2 + p,
+.demo-sibling-container h4 + p {
+    border-left: 4px solid #4C9FAD;
+    background-color: #EAF4F8;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    color: #123B5D;
+    font-weight: bold;
+}
+
+/* 10. NTH-CHILD — odd */
+table.news-table tr:nth-child(odd),
+.demo-stripes-list li:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+/* 11. NTH-CHILD — even */
+table.news-table tr:nth-child(even),
+.demo-stripes-list li:nth-child(even) {
+    background-color: #F4FAFC;
+}
+
+
+/* ==========================================================================
+   GENERAL WEBSITE STYLES (MATCHING EXPERIMENT 3 THEME & STRUCTURE)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Reset & Global Styles
+   -------------------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #183B4E;
+    background-color: #EAF4F8;
+}
+
+/* Fluid Container (adapts dynamically to device width) */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+/* Flexible Responsive Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #005B96;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   Header & Navigation (Matching Exp 1 & Exp 2 Colors: #123B5D)
+   -------------------------------------------------------------------------- */
+header {
+    background-color: #123B5D;
+    color: #FFFFFF;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #D9EEF7;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    transition: background 0.3s;
+}
+
+/* --------------------------------------------------------------------------
+   Breaking News Banner
+   -------------------------------------------------------------------------- */
+.news-banner {
+    background-color: #F4C95D;
+    color: #1D3557;
+    padding: 10px 15px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 2px solid #E0B440;
+}
+
+/* --------------------------------------------------------------------------
+   Content Card Sections & Dividers
+   -------------------------------------------------------------------------- */
+.card-section {
+    background-color: #FFFFFF;
+    border: 1px solid #A8CCD7;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.section-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.section-heading {
+    color: #123B5D;
+    font-size: 1.5rem;
+}
+
+hr.divider {
+    border: none;
+    height: 3px;
+    background-color: #4C9FAD;
+    margin-bottom: 15px;
+    margin-top: 6px;
+}
+
+/* Academic Verification Badges */
+.lab-badge {
+    display: inline-block;
+    background-color: #123B5D;
+    color: #FFFFFF;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border: 1px solid #246B91;
+}
+
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.badge-hero {
+    background-color: #F4C95D;
+    color: #123B5D;
+    border-color: #E0B440;
+    margin-bottom: 15px;
+    align-self: flex-start;
+}
+
+/* --------------------------------------------------------------------------
+   Hero Section (Demonstrating Multiple Backgrounds)
+   -------------------------------------------------------------------------- */
+.hero-box {
+    color: #FFFFFF;
+    padding: 40px 30px;
+    margin-bottom: 25px;
+    border: 1px solid #A8CCD7;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-tag {
+    display: inline-block;
+    background-color: #246B91;
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 8px;
+    align-self: flex-start;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 1.9rem;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    line-height: 1.3;
+}
+
+.hero-desc {
+    font-size: 1.05rem;
+    color: #EAF4F8;
+    margin-bottom: 16px;
+    max-width: 850px;
+    line-height: 1.6;
+}
+
+.hero-meta {
+    font-size: 0.88rem;
+    color: #D9EEF7;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    transition: background 0.3s;
+}
+
+.btn-hero {
+    background-color: #F4C95D;
+    color: #123B5D;
+    align-self: flex-start;
+}
+
+/* --------------------------------------------------------------------------
+   About Section (Side-by-Side Flex Layout)
+   -------------------------------------------------------------------------- */
+.about-box {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image > img {
+    flex: 1;
+    width: 100%;
+    max-width: 300px;
+}
+
+/* --------------------------------------------------------------------------
+   Spotlight Featured Story (border-image)
+   -------------------------------------------------------------------------- */
+.featured-border-story {
+    background-color: #FFFFFF;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.featured-story-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.featured-img-col {
+    flex: 1;
+    max-width: 320px;
+}
+
+.featured-text-col {
+    flex: 2;
+}
+
+.story-headline {
+    color: #123B5D;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.story-desc {
+    font-size: 0.95rem;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+.story-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.85rem;
+    color: #555;
+    background-color: #F4FAFC;
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #D1E5ED;
+}
+
+/* --------------------------------------------------------------------------
+   News Categories (CSS Grid)
+   -------------------------------------------------------------------------- */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.category-card {
+    background-color: #F4FAFC;
+    border: 1px solid #C4DFE6;
+    padding: 15px;
+    text-align: center;
+}
+
+.category-card h3 {
+    color: #1F618D;
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+}
+
+.category-card p {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+/* --------------------------------------------------------------------------
+   Latest News Articles Grid
+   -------------------------------------------------------------------------- */
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.article-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D1E5ED;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.article-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #246B91;
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 3px 8px;
+    margin-bottom: 8px;
+    align-self: flex-start;
+}
+
+.article-title {
+    color: #123B5D;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.article-desc {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+.read-time {
+    font-size: 0.8rem;
+    color: #777;
+    border-top: 1px solid #EEE;
+    padding-top: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   Adjacent Sibling Box
+   -------------------------------------------------------------------------- */
+.sibling-box {
+    background-color: #FFFFFF;
+    border: 1px solid #C4DFE6;
+    padding: 18px;
+    margin-top: 10px;
+}
+
+.sibling-box h2 {
+    color: #123B5D;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.standard-followup {
+    font-size: 0.92rem;
+    color: #555;
+    padding: 5px;
+}
+
+.standard-followup code {
+    background-color: #EAF4F8;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-family: monospace;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Table
+   -------------------------------------------------------------------------- */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table.news-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+table.news-table th, table.news-table td {
+    padding: 10px 12px;
+    border: 1px solid #7AAAB8;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+table.news-table th {
+    background-color: #246B91;
+    color: #FFFFFF;
+}
+
+/* --------------------------------------------------------------------------
+   CSS Concepts Demonstration Grid
+   -------------------------------------------------------------------------- */
+.concepts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.concept-demo-card {
+    background-color: #F4FAFC;
+    border: 1px solid #C4DFE6;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.concept-num {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    background-color: #246B91;
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: bold;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.concept-demo-card h4 {
+    color: #123B5D;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.concept-demo-card p {
+    font-size: 0.88rem;
+    color: #444;
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+.demo-box {
+    padding: 10px;
+    text-align: center;
+    font-size: 0.82rem;
+    font-weight: bold;
+    color: #123B5D;
+}
+
+.demo-radius-box {
+    background-color: #EAF4F8;
+    border: 2px dashed #4C9FAD;
+}
+
+.demo-hover-box {
+    background-color: #EAF4F8;
+    border: 1px solid #246B91;
+    transition: all 0.25s ease;
+}
+
+.demo-hover-box:hover {
+    background-color: #246B91;
+    color: #FFFFFF;
+}
+
+.demo-focus-input,
+.demo-required-input,
+.demo-valid-input,
+.demo-invalid-input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #7AAAB8;
+    font-size: 0.85rem;
+    color: #183B4E;
+}
+
+.demo-sibling-container {
+    background-color: #FFFFFF;
+    border: 1px solid #D1E5ED;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.demo-sibling-container h4 {
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.demo-sibling-container p {
+    font-size: 0.80rem;
+    margin-bottom: 4px;
+}
+
+.demo-sibling-container .non-adjacent-text {
+    color: #888;
+    padding: 2px 4px;
+}
+
+.demo-stripes-list {
+    list-style: none;
+    border: 1px solid #7AAAB8;
+    overflow: hidden;
+}
+
+.demo-stripes-list li {
+    padding: 5px 10px;
+    font-size: 0.80rem;
+    font-weight: bold;
+    color: #183B4E;
+}
+
+/* --------------------------------------------------------------------------
+   Newsletter Form Box
+   -------------------------------------------------------------------------- */
+.form-box {
+    background-color: #FFFFFF;
+    border: 1px solid #A8CCD7;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.lab-instruction-box {
+    background-color: #EAF4F8;
+    border: 1px solid #4C9FAD;
+    padding: 10px 14px;
+    color: #123B5D;
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+
+.lab-instruction-box code {
+    background-color: #FFFFFF;
+    padding: 2px 6px;
+    border: 1px solid #A8CCD7;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 600px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #123B5D;
+}
+
+.required-star {
+    color: #C62828;
+}
+
+.newsletter-form input,
+.newsletter-form select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #7AAAB8;
+    font-size: 0.95rem;
+    color: #183B4E;
+    background-color: #FFFFFF;
+}
+
+.btn-submit {
+    background-color: #246B91;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+footer {
+    background-color: #123B5D;
+    color: #D9EEF7;
+    text-align: center;
+    padding: 20px 15px;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #F4C95D;
+}
+
+
+/* ==========================================================================
+   THE 5 RESPONSIVE MEDIA QUERY BREAKPOINTS (CONSISTENT WITH EXPERIMENT 3)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   BREAKPOINT 5: Extra Large Devices (Widescreen Displays: > 1200px)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1201px) {
+    .container {
+        max-width: 1200px;
+    }
+    
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .articles-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   BREAKPOINT 4: Large Devices (Desktops & Laptops: 1025px - 1200px)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .container {
+        width: 92%;
+    }
+    
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+    
+    .articles-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   BREAKPOINT 3: Medium Devices (Tablets: 769px - 1024px)
+   -------------------------------------------------------------------------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+    header h1 {
+        font-size: 1.9rem;
+    }
+    
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .articles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .about-box,
+    .featured-story-grid {
+        gap: 15px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   BREAKPOINT 2: Small Devices (Phablets / Large Mobile: 481px - 768px)
+   -------------------------------------------------------------------------- */
+@media (min-width: 481px) and (max-width: 768px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+    
+    header p {
+        font-size: 0.95rem;
+    }
+    
+    /* Stack flex layouts */
+    .about-box,
+    .featured-story-grid {
+        flex-direction: column;
+    }
+    
+    .featured-img-col {
+        max-width: 100%;
+    }
+    
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .articles-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   BREAKPOINT 1: Extra Small Devices (Mobile Phones: <= 480px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .container {
+        width: 95%;
+        padding: 8px;
+    }
+    
+    header {
+        padding: 18px 10px;
+    }
+    
+    header h1 {
+        font-size: 1.4rem;
+    }
+    
+    header p {
+        font-size: 0.85rem;
+    }
+    
+    .hero-box {
+        padding: 24px 16px;
+    }
+    
+    .hero-title {
+        font-size: 1.4rem;
+    }
+    
+    /* Stack navigation links vertically on mobile */
+    .nav-links {
+        flex-direction: column;
+        gap: 6px;
+    }
+    
+    .nav-links a {
+        display: block;
+        background-color: #1F4F7A;
+        padding: 8px;
+    }
+    
+    .about-box,
+    .featured-story-grid {
+        flex-direction: column;
+    }
+    
+    .featured-img-col {
+        max-width: 100%;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .articles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .btn-hero,
+    .btn-submit {
+        width: 100%;
+    }
+}

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Viewport meta tag for responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech News Aggregator — TechPulse (Exp 4)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="top">
+        <h1>Tech News Aggregator — TechPulse</h1>
+        <p>Your daily source for technology updates and learning resources</p>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="#hero">Hero</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#latest-news">Latest News</a></li>
+                <li><a href="#sibling-demo">Sibling Demo</a></li>
+                <li><a href="#table-section">News Table</a></li>
+                <li><a href="#css-concepts">CSS Concepts</a></li>
+                <li><a href="#subscribe">Newsletter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breaking News Banner -->
+    <div class="news-banner">
+        &#9733; Today's Briefing: Explore AI, Cloud Security, Next-Gen Hardware, and Advanced CSS3 Features!
+    </div>
+
+    <!-- Main Content Container (Fluid 90% Width) -->
+    <main class="container">
+
+        <!-- Featured Story / Hero Section (Demonstrating Multiple Backgrounds) -->
+        <section class="hero-box" id="hero">
+            <span class="lab-badge badge-hero">&#10003; Multiple Backgrounds &mdash; background-image</span>
+            <span class="hero-tag">FEATURED BRIEFING &bull; COMPUTING ARCHITECTURE</span>
+            <h2 class="hero-title">Next-Generation Neural Processors Accelerate Cloud Computing</h2>
+            <p class="hero-desc">
+                High-density semiconductor architectures and on-chip tensor engines are transforming data centers, delivering exponential computational throughput while reducing enterprise energy footprints.
+            </p>
+            <div class="hero-meta">
+                <span>&bull; Author: TechPulse Research Desk</span>
+                <span>&bull; Published: October 24, 2026</span>
+                <span>&bull; Reading Time: 6 min read</span>
+            </div>
+            <a href="#latest-news" class="btn btn-hero">Explore All Headlines &darr;</a>
+        </section>
+
+        <!-- About Section (Flexible Image & Text Flexbox) -->
+        <section class="card-section" id="about">
+            <h2 class="section-heading">About the Aggregator</h2>
+            <hr class="divider">
+            <div class="about-box">
+                <div class="about-text">
+                    <p>The <b>Tech News Aggregator</b> brings important stories from software engineering, artificial intelligence, cloud systems, and cybersecurity into one convenient, academic laboratory hub.</p>
+                    <br>
+                    <p>This fourth experiment extends our responsive layout from Experiment 3 by implementing <b>advanced CSS3 properties</b> including border-radius, border-image, multiple comma-separated backgrounds, pseudo-classes, the adjacent sibling combinator, and alternating nth-child row striping.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Responsive Image with max-width: 100% -->
+                    <img src="https://th.bing.com/th/id/OIP.iDcPdpjUC_zuvHgmp9qXYwHaEK?w=307&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" 
+                         alt="Technology and Integrated Circuit Board Illustration">
+                </div>
+            </div>
+        </section>
+
+        <!-- Spotlight Featured Story (Demonstrating border-image) -->
+        <section class="card-section" id="featured">
+            <div class="section-header-flex">
+                <h2 class="section-heading">Spotlight Technology Story</h2>
+                <span class="lab-badge badge-border-image">&#10003; border-image &mdash; Featured Story</span>
+            </div>
+            <hr class="divider">
+
+            <article class="featured-border-story">
+                <div class="featured-story-grid">
+                    <div class="featured-img-col">
+                        <img src="https://th.bing.com/th/id/OIP.X8y1l_zkDv41C-jA9ZGnWwAAAA?w=283&h=187&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" 
+                             alt="Cybersecurity matrix stream and digital code security shield">
+                    </div>
+                    <div class="featured-text-col">
+                        <span class="tag">Cybersecurity</span>
+                        <h3 class="story-headline">Autonomous Defense Agents Neutralize Enterprise Zero-Day Threats</h3>
+                        <p class="story-desc">
+                            Modern security infrastructure now leverages autonomous threat detection kernels that isolate vulnerable attack vectors in real time, preventing distributed intrusions before perimeters are breached.
+                        </p>
+                        <div class="story-stats">
+                            <span><strong>Status:</strong> Verified Defense</span>
+                            <span><strong>Target:</strong> Cloud Infrastructure</span>
+                            <span><strong>Latency:</strong> &lt; 2.5 ms</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- News Categories (CSS Grid) -->
+        <section class="card-section" id="categories">
+            <h2 class="section-heading">News Categories</h2>
+            <hr class="divider">
+            <p>Our stories are organized into six major technology domains:</p>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <h3>Artificial Intelligence</h3>
+                    <p>Machine Learning, Deep Learning, and generative LLM models.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Cybersecurity</h3>
+                    <p>Network defense, encryption protocols, and zero-trust security.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Cloud Computing</h3>
+                    <p>Distributed clusters, container engines, and serverless backends.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Software</h3>
+                    <p>Modern programming languages, compiler design, and dev tools.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Gadgets</h3>
+                    <p>Next-generation smart wearables, IoT sensors, and consumer chips.</p>
+                </div>
+                <div class="category-card">
+                    <h3>Startups</h3>
+                    <p>Venture funding, breakthrough engineering, and tech innovation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest News Articles (Responsive 3-Column Card Layout) -->
+        <section class="card-section" id="latest-news">
+            <div class="section-header-flex">
+                <h2 class="section-heading">Latest Featured Stories</h2>
+                <div class="badge-group">
+                    <span class="lab-badge badge-radius">&#10003; border-radius &mdash; Rounded News Card</span>
+                    <span class="lab-badge badge-hover">&#10003; :hover &mdash; Move cursor over this card</span>
+                </div>
+            </div>
+            <hr class="divider">
+            
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <img src="https://th.bing.com/th/id/OIP.g9HZaVOIwZd5gkMDXRTYVgHaD9?w=290&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Artificial Intelligence Neural Interface">
+                    <div class="article-body">
+                        <span class="tag">AI</span>
+                        <h3 class="article-title">AI Models Are Reshaping Modern Software Development</h3>
+                        <p class="article-desc">Automated reasoning tools and symbolic code assistants are assisting developers in writing cleaner, more reliable applications.</p>
+                        <span class="read-time">&#128337; 6 min read &bull; Oct 24, 2026</span>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <img src="data:image/webp;base64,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" alt="Cybersecurity Protection Lock">
+                    <div class="article-body">
+                        <span class="tag">Security</span>
+                        <h3 class="article-title">Cloud Security Becomes a Priority for Enterprise Systems</h3>
+                        <p class="article-desc">Continuous posture management and quantum-safe cipher algorithms are being integrated across enterprise networks.</p>
+                        <span class="read-time">&#128337; 5 min read &bull; Oct 23, 2026</span>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <img src="https://th.bing.com/th/id/OIP.EQcSkLZTYhhClBl2-LK1mgHaEK?w=292&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Datacenter Server Racks">
+                    <div class="article-body">
+                        <span class="tag">Cloud</span>
+                        <h3 class="article-title">Next-Generation Chips Push Computing Performance Further</h3>
+                        <p class="article-desc">High-bandwidth 3D stacked memory architectures are lowering computational latency across high-throughput clusters.</p>
+                        <span class="read-time">&#128337; 4 min read &bull; Oct 23, 2026</span>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card">
+                    <img src="https://th.bing.com/th/id/OIP.0_v9QDnwi_GXQCwjIEvjRgHaEK?w=314&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Programming Code on Monitor">
+                    <div class="article-body">
+                        <span class="tag">Software</span>
+                        <h3 class="article-title">Open Source AI Tools Expand Developer Possibilities</h3>
+                        <p class="article-desc">Accessible open-weight neural weights and lightweight runtime frameworks allow engineers to test models locally.</p>
+                        <span class="read-time">&#128337; 5 min read &bull; Oct 22, 2026</span>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card">
+                    <img src="https://th.bing.com/th/id/OIP.X9NEF-qstU9yVJ33XJfAxwHaEK?w=315&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Connected Audio Wearable Gadget">
+                    <div class="article-body">
+                        <span class="tag">Gadgets</span>
+                        <h3 class="article-title">Smart Devices Become More Connected</h3>
+                        <p class="article-desc">Ultra-low power mesh communication chips enable personal wearable sensors to exchange data with zero overhead.</p>
+                        <span class="read-time">&#128337; 3 min read &bull; Oct 21, 2026</span>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="article-card">
+                    <img src="https://th.bing.com/th/id/OIP.020GkbrmLFZcXG2S-Zr56QHaEJ?w=277&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Tech Startup Team Workstation">
+                    <div class="article-body">
+                        <span class="tag">Startups</span>
+                        <h3 class="article-title">Cybersecurity Teams Prepare for New Digital Threats</h3>
+                        <p class="article-desc">Fast-growing startups are introducing automated vulnerability testing suites that mimic adversarial behaviors.</p>
+                        <span class="read-time">&#128337; 4 min read &bull; Oct 20, 2026</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Adjacent Sibling Demonstration -->
+        <section class="card-section" id="sibling-demo">
+            <div class="section-header-flex">
+                <h2 class="section-heading">Adjacent Sibling Combinator Lab Test</h2>
+                <span class="lab-badge badge-sibling">&#10003; A + B &mdash; Adjacent Sibling Selector</span>
+            </div>
+            <hr class="divider">
+
+            <div class="sibling-box">
+                <h2>Adjacent Sibling Selector</h2>
+                <p>This paragraph is directly after the heading and is styled using h2 + p.</p>
+                <p class="standard-followup">
+                    This second paragraph follows another paragraph rather than the &lt;h2&gt; heading. Because it is not immediately adjacent, it retains normal paragraph styling, visually proving the strict adjacency rule of the <code>h2 + p</code> selector.
+                </p>
+            </div>
+        </section>
+
+        <!-- News Table Section (Demonstrating :nth-child odd & even) -->
+        <section class="card-section" id="table-section">
+            <div class="section-header-flex">
+                <h2 class="section-heading">Latest Technology News</h2>
+                <span class="lab-badge badge-table">&#10003; :nth-child(odd/even) &mdash; Alternating News Rows</span>
+            </div>
+            <hr class="divider">
+            <p>Summary of latest published technology telemetry across sources:</p>
+
+            <div class="table-wrapper">
+                <table class="news-table">
+                    <thead>
+                        <tr>
+                            <th>Source</th>
+                            <th>Category</th>
+                            <th>Headline</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>MIT Tech Review</td>
+                            <td>Artificial Intelligence</td>
+                            <td>Generative Reasoning Benchmarks Exceed Baselines</td>
+                            <td>Oct 24, 2026</td>
+                            <td>Verified</td>
+                        </tr>
+                        <tr>
+                            <td>Ars Technica</td>
+                            <td>Cybersecurity</td>
+                            <td>Critical Security Advisory Issued for OpenSSL</td>
+                            <td>Oct 24, 2026</td>
+                            <td>Urgent</td>
+                        </tr>
+                        <tr>
+                            <td>Cloud Native Wire</td>
+                            <td>Cloud Computing</td>
+                            <td>Kubernetes Runtime Implements WASM Extensions</td>
+                            <td>Oct 23, 2026</td>
+                            <td>Trending</td>
+                        </tr>
+                        <tr>
+                            <td>IEEE Spectrum</td>
+                            <td>Hardware / Chips</td>
+                            <td>Optical Interconnects Boost Multi-GPU Cluster Bandwidth</td>
+                            <td>Oct 23, 2026</td>
+                            <td>Verified</td>
+                        </tr>
+                        <tr>
+                            <td>Wired Enterprise</td>
+                            <td>Software</td>
+                            <td>Rust Language Finalizes Async Trait Standardization</td>
+                            <td>Oct 22, 2026</td>
+                            <td>Active</td>
+                        </tr>
+                        <tr>
+                            <td>TechCrunch</td>
+                            <td>Startups</td>
+                            <td>Autonomous Robotics Firm Secures Growth Capital</td>
+                            <td>Oct 21, 2026</td>
+                            <td>Trending</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- CSS Concepts Demonstration Section -->
+        <section class="card-section" id="css-concepts">
+            <h2 class="section-heading">CSS Concepts Demonstrated</h2>
+            <hr class="divider">
+            <p>Academic verification cards detailing all ten required CSS3 laboratory features:</p>
+
+            <div class="concepts-grid">
+
+                <!-- 1. Rounded Corners -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">1</span>
+                    <h4>Rounded Corners</h4>
+                    <p>Applies smooth curvature to cards, inputs, buttons, and badges using <code>border-radius</code>.</p>
+                    <div class="demo-box demo-radius-box">
+                        <span>border-radius: 6px</span>
+                    </div>
+                </div>
+
+                <!-- 2. Border Image -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">2</span>
+                    <h4>Border Image</h4>
+                    <p>Renders a stylized gradient frame around the spotlight card using <code>border-image</code>.</p>
+                    <div class="demo-box demo-border-image-box">
+                        <span>border-image gradient frame</span>
+                    </div>
+                </div>
+
+                <!-- 3. Multiple Backgrounds -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">3</span>
+                    <h4>Multiple Backgrounds</h4>
+                    <p>Stasks a linear gradient overlay and remote image on the hero using <code>background-image</code>.</p>
+                    <div class="demo-box demo-multi-bg-box">
+                        <span>gradient + image</span>
+                    </div>
+                </div>
+
+                <!-- 4. :hover -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">4</span>
+                    <h4>:hover</h4>
+                    <p>Produces subtle elevation, shadow, and border transitions on cursor interaction.</p>
+                    <div class="demo-box demo-hover-box">
+                        <span>:hover &mdash; Hover over this card</span>
+                    </div>
+                </div>
+
+                <!-- 5. :focus -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">5</span>
+                    <h4>:focus</h4>
+                    <p>Highlights active input fields with an outline glow and clear border color.</p>
+                    <input type="text" class="demo-focus-input" placeholder="Click here to test :focus" aria-label="Demo Focus Input">
+                </div>
+
+                <!-- 6. :required -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">6</span>
+                    <h4>:required</h4>
+                    <p>Applies a distinct yellow left accent border on mandatory input elements.</p>
+                    <input type="text" class="demo-required-input" required value="Mandatory field indicator" readonly aria-label="Demo Required Input">
+                </div>
+
+                <!-- 7. :valid -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">7</span>
+                    <h4>:valid</h4>
+                    <p>Provides subtle green visual feedback when a proper email format is supplied.</p>
+                    <input type="email" class="demo-valid-input" value="contact@techpulse.org" aria-label="Demo Valid Input">
+                </div>
+
+                <!-- 8. :invalid -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">8</span>
+                    <h4>:invalid</h4>
+                    <p>Provides red visual alert feedback when an incomplete or malformed email is detected.</p>
+                    <input type="email" class="demo-invalid-input" value="incomplete-email-format" aria-label="Demo Invalid Input">
+                </div>
+
+                <!-- 9. A + B -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">9</span>
+                    <h4>A + B Combinator</h4>
+                    <p>Selects strictly the first sibling element that directly follows another.</p>
+                    <div class="demo-sibling-container">
+                        <h4>Heading A</h4>
+                        <p>Adjacent Paragraph B (Styled)</p>
+                        <p class="non-adjacent-text">Second Paragraph (Normal)</p>
+                    </div>
+                </div>
+
+                <!-- 10. nth-child(odd/even) -->
+                <div class="concept-demo-card">
+                    <span class="concept-num">10</span>
+                    <h4>nth-child(odd/even)</h4>
+                    <p>Creates automatic alternating table row striping without manual CSS classes.</p>
+                    <ul class="demo-stripes-list">
+                        <li>Row 1 &mdash; nth-child(odd)</li>
+                        <li>Row 2 &mdash; nth-child(even)</li>
+                        <li>Row 3 &mdash; nth-child(odd)</li>
+                        <li>Row 4 &mdash; nth-child(even)</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Newsletter Form (Demonstrating :required, :focus, :valid, :invalid, :hover) -->
+        <section class="card-section" id="subscribe">
+            <div class="section-header-flex">
+                <h2 class="section-heading">Subscribe to TechPulse</h2>
+                <span class="lab-badge badge-form">&#10003; Pseudo-Classes &mdash; :required, :focus, :valid, :invalid</span>
+            </div>
+            <hr class="divider">
+
+            <div class="form-box">
+                <p style="margin-bottom: 12px; color: #183B4E;">
+                    Stay informed with our daily technology digests. Please complete the subscription form below:
+                </p>
+
+                <div class="lab-instruction-box">
+                    <strong>&rarr; Interactive Lab Test:</strong> Enter an invalid email and then a valid email to observe <code>:invalid</code> and <code>:valid</code>.
+                </div>
+
+                <form class="newsletter-form" action="#subscribe" method="get">
+                    <div class="form-group">
+                        <label for="fullname">Full Name: <span class="required-star">*</span></label>
+                        <input type="text" id="fullname" name="fullname" placeholder="e.g. Alex Johnson" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address: <span class="required-star">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="e.g. alex@techpulse.org" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Preferred Category: <span class="required-star">*</span></label>
+                        <select id="category" name="category" required>
+                            <option value="">-- Select a Category --</option>
+                            <option value="ai">Artificial Intelligence</option>
+                            <option value="security">Cybersecurity</option>
+                            <option value="cloud">Cloud Computing</option>
+                            <option value="software">Software Engineering</option>
+                            <option value="gadgets">Gadgets &amp; Hardware</option>
+                            <option value="startups">Startups</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-submit">Subscribe to TechPulse</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Tech News Aggregator &bull; SEM 5 Web Technology Lab (Experiment 4)</p>
+        <p style="margin-top: 5px; font-size: 0.85rem;">
+            Built with HTML5 and CSS3 Advanced Concepts &bull; <a href="#top">Back to Top</a>
+        </p>
+    </footer>
+
+</body>
+</html>
